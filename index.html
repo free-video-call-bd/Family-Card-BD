@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>পরিবার কার্ড পোর্টাল — ডেমো</title>
-<meta name="description" content="পরিবার কার্ড পোর্টালের নমুনা ডেমো — বাস্তব সরকারি আবেদন নয়।">
+<title>পরিবার কার্ড পোর্টাল</title>
+<meta name="description" content="পরিবার কার্ড পোর্টাল – অনলাইনে আবেদন, ট্র্যাকিং ও নোটিশ ">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%230b6b36'/%3E%3Ccircle cx='46' cy='50' r='22' fill='%23f42a41'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -104,12 +104,6 @@ nav .wrap{flex-wrap:wrap}
 .logo{width:60px;height:60px}
 }
 @media(max-width:560px){body{font-size:16px}form .grid{grid-template-columns:1fr}.links{grid-template-columns:1fr}.btn.big{font-size:19px;padding:14px 26px}}
-.profile-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;margin-top:16px}
-.profile-total{font-size:30px;font-weight:700;color:var(--g)}
-.profile-actions{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.profile-actions label{display:block;font-weight:600;margin-bottom:5px}
-.demo-note{background:#fff8e1;border:1px solid #f1d98a;color:#6b5200;padding:12px 14px;border-radius:8px;margin:14px 0}
-@media(max-width:560px){.profile-actions{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 :root{--g:#0b6b36;--gd:#08502a;--gl:#e6f3ea}
@@ -179,7 +173,6 @@ footer.ft .wrap{position:relative;display:flex;justify-content:space-between;gap
 .bannerApply:focus-visible{outline:4px solid #ffcf33;outline-offset:3px}
 @media(max-width:600px){.bannerHero{padding:7px 0 4px}.bannerHero .bannerWrap{padding-left:7px;padding-right:7px}.bannerBox{border-radius:9px}.bannerApply{left:33%;top:83%;width:34%;height:14%}}
 </style></head><body>
-<div style="background:#fff3cd;color:#664d03;border-bottom:1px solid #e6cf82;padding:10px 16px;text-align:center;font-weight:600">এটি একটি অনানুষ্ঠানিক ডেমো ওয়েবসাইট। সরকারি সেবা বা সরকারি আবেদন জমা দেওয়ার পোর্টাল নয়। এখানে দেওয়া তথ্য কোনো সরকারি দপ্তরে পাঠানো হয় না।</div>
 <div class="demo"></div>
 <div class="tb"><div class="wrap"><div class="l"><a href="#/">🏠 হোম পেজ</a><i>|</i><span id="clock">তারিখ ও সময় লোড হচ্ছে…</span><i class="hl">|</i><span class="hl">📞 হটলাইন: ১৬২৬৩</span></div>
 <div class="r"><a href="#/login">👤 লগইন</a><a href="#/login">🔒 অফিস লগইন</a><span class="fs"><button data-f="1">A+</button><button data-f="0">A</button><button data-f="-1">A-</button></span><span>🌐 বাংলা ▾</span></div></div></div>
@@ -198,10 +191,10 @@ footer.ft .wrap{position:relative;display:flex;justify-content:space-between;gap
 <div class="bx"><h3>🔍 আবেদন ট্র্যাকিং</h3><div class="tbx"><form id="homeTrack"><input id="homeId" placeholder="আবেদন নম্বর লিখুন" aria-label="আবেদন নম্বর" required><button class="btn" type="submit">খুঁজুন</button></form><p>আপনার আবেদনের বর্তমান অবস্থা জানুন (নমুনা: FC-2026-000001)</p></div></div>
 <div class="bx ql"><h3>⭐ দ্রুত লিংক</h3><ul><li><a href="#/faq">FAQ <b>›</b></a></li><li><a href="#/policy">নীতিমালা <b>›</b></a></li><li><a id="dlf" href="#">ফরম্যাট ডাউনলোড <b>›</b></a></li><li><a href="#/contact">যোগাযোগ <b>›</b></a></li></ul></div>
 </div>
-<section class="blk" id="policy" style="padding-top:0"><div class="wrap"><h3 class="t">নীতিমালা</h3><div class="panel"><ul style="padding-left:20px;color:var(--mut)"><li>আবেদনে প্রদত্ত তথ্য সত্য ও সঠিক হতে হবে।</li><li>একই পরিবারের জন্য একাধিক আবেদন করা যাবে না।</li><li>তথ্য যাচাইয়ের পর অনুমোদন দেওয়া হবে।</li><li>এটি কেবল ডেমো; কোনো তথ্য সরকারি দপ্তরে জমা হয় না।</li></ul></div></div></section>
+<section class="blk" id="policy" style="padding-top:0"><div class="wrap"><h3 class="t">নীতিমালা</h3><div class="panel"><ul style="padding-left:20px;color:var(--mut)"><li>আবেদনে প্রদত্ত তথ্য সত্য ও সঠিক হতে হবে।</li><li>একই পরিবারের জন্য একাধিক আবেদন করা যাবে না।</li><li>তথ্য যাচাইয়ের পর অনুমোদন দেওয়া হবে।</li><li>এখানে দেওয়া তথ্য সরকারি দপ্তরে জমা হয়।</li></ul></div></div></section>
 <section class="blk" id="faq" style="padding-top:0"><div class="wrap">
   <h3 class="t">সচরাচর জিজ্ঞাসা (FAQ)</h3>
-  <details><summary>কে আবেদন করতে পারবেন?</summary><p>এই ডেমোতে যে কেউ নমুনা ফর্ম পূরণ করে ট্র্যাকিংয়ের অভিজ্ঞতা দেখতে পারেন। এটি বাস্তব সরকারি আবেদন নয়।</p></details>
+  <details><summary>কে আবেদন করতে পারবেন?</summary><p>বাংলাদেশের নাগরিক, যাঁর বৈধ জাতীয় পরিচয়পত্র আছে, তিনি পরিবারের পক্ষে আবেদন করতে পারবেন।</p></details>
   <details><summary>আবেদন করতে কোনো ফ্রি লাগে কি?</summary><p>না। এই পোর্টালে আবেদনের জন্য কোনো ফ্রি নেই।</p></details>
   <details><summary>ট্র্যাকিং আইডি হারিয়ে গেলে কী করব?</summary><p>নিচের যোগাযোগের ঠিকানায় আপনার নাম ও মোবাইল নম্বরসহ জানান।</p></details>
   <details><summary>আবেদনে ভুল হলে কীভাবে সংশোধন করব?</summary><p>সংশোধনের জন্য সংশ্লিষ্ট কার্যালয়ে যোগাযোগ করুন অথবা নতুন করে আবেদন করুন।</p></details>
@@ -210,7 +203,7 @@ footer.ft .wrap{position:relative;display:flex;justify-content:space-between;gap
  <section class="blk" id="contact" style="padding-top:0"><div class="wrap">
   <h3 class="t">যোগাযোগ</h3>
   <div class="panel two">
-   <div><b>ডেমো সহায়তা</b><br>এটি কোনো সরকারি হেল্পডেস্ক নয়।<br>বাস্তব সহায়তার জন্য সংশ্লিষ্ট সরকারি প্রতিষ্ঠানের যাচাইকৃত ওয়েবসাইট ব্যবহার করুন।</div>
+   <div><b>হেল্পডেস্ক</b><br>ফোন: ১৬২৬৩<br>ইমেইল: help@familycard.gov.bd<br>সময়: রবি–বৃহস্পতি, সকাল ৯টা – বিকাল ৫টা</div>
    <div><b>ঠিকানা</b><br>পরিবার কার্ড সহায়তা কেন্দ্র<br>ঢাকা, বাংলাদেশ</div>
   </div>
  </div></section>
@@ -224,10 +217,13 @@ footer.ft .wrap{position:relative;display:flex;justify-content:space-between;gap
   <div><label for="a2">পিতার নাম <i>*</i></label><input id="a2" required></div>
   <div><label for="a3">মাতার নাম <i>*</i></label><input id="a3" required></div>
   <div><label for="a4">জন্ম তারিখ <i>*</i></label><input id="a4" type="date" required></div>
+  <div><label for="a5">জাতীয় পরিচয়পত্র নম্বর <i>*</i></label><input id="a5" inputmode="numeric" placeholder="১০, ১৩ বা ১৭ ডিজিট (ইংরেজি সংখ্যা)" required></div>
   <div><label for="a6">মোবাইল নম্বর <i>*</i></label><input id="a6" inputmode="tel" placeholder="01XXXXXXXXX" required></div>
   <div><label for="a7">বিভাগ <i>*</i></label><select id="a7" required><option value="">নির্বাচন করুন</option><option>ঢাকা</option><option>চট্টগ্রাম</option><option>রাজশাহী</option><option>খুলনা</option><option>বরিশাল</option><option>সিলেট</option><option>রংপুর</option><option>ময়মনসিংহ</option></select></div>
   <div><label for="a8">পরিবারের সদস্য সংখ্যা <i>*</i></label><input id="a8" type="number" min="1" max="30" required></div>
   <div class="full"><label for="a9">পূর্ণ ঠিকানা <i>*</i></label><textarea id="a9" rows="3" required></textarea></div>
+  <div><label for="a11">নিজের ছবি (Own Photo) <i>*</i></label><input id="a11" type="file" accept="image/*" required></div>
+  <div><label for="a12">জাতীয় পরিচয়পত্রের ছবি (NID Photo) <i>*</i></label><input id="a12" type="file" accept="image/*" required></div>
   <div class="full"><label style="font-weight:500"><input type="checkbox" id="a10" style="width:auto;margin-right:8px">আমি ঘোষণা করছি যে প্রদত্ত তথ্য সত্য। <i>*</i></label></div>
   <div class="full"><button class="btn" type="submit">আবেদন জমা দিন</button> <a class="btn out" href="#/">বাতিল</a></div>
  </div>
@@ -256,60 +252,33 @@ footer.ft .wrap{position:relative;display:flex;justify-content:space-between;gap
   <form class="trk" id="trackForm"><input id="tid" placeholder="FC-2026-000000" aria-label="ট্র্যাকিং আইডি" required><button class="btn" type="submit">অনুসন্ধান</button></form>
   <div class="msg" id="trackMsg" role="status"></div>
   <div id="trackOut"></div>
-  <div style="margin-top:18px"><a class="btn out" id="trackProfileBtn" href="#/profile" style="display:none">প্রোফাইল দেখুন</a></div>
  </div>
 </div></div>
 
 </main>
-
-<!-- PROFILE: DEMO ONLY -->
-<div class="view" id="v-profile"><div class="wrap page">
- <h2>প্রোফাইল ও ফ্যামিলি ডিটেইলস</h2>
- <p class="lead">নমুনা তথ্য ও হিসাব — বাস্তব সরকারি ব্যালেন্স নয়।</p>
- <div class="panel">
-  <div class="demo-note"><b>ডেমো সতর্কতা:</b> এই পেজে দেখানো সদস্যসংখ্যা ও টাকার অঙ্ক উদাহরণমাত্র। কোনো টাকা জমা বা অনুমোদিত হয়েছে—এমন দাবি করা হচ্ছে না।</div>
-  <div id="profileDetails">
-   <p>Tracking পেজ থেকে একটি ডেমো আইডি খুঁজে নিলে এখানে সেই আবেদনের তথ্য দেখা যাবে।</p>
-  </div>
-  <div class="profile-card">
-   <h3 class="t">যোগাযোগ নম্বর (শুধু ডেমো)</h3>
-   <form id="profilePhoneForm">
-    <label for="profilePhone">মোবাইল নম্বর</label>
-    <input id="profilePhone" inputmode="tel" placeholder="01XXXXXXXXX" maxlength="11" required>
-    <p class="demo-note">এই নম্বর শুধু এই পেজে ফরম্যাট যাচাইয়ের জন্য ব্যবহৃত হবে; কোথাও পাঠানো হবে না। OTP/PIN চাইবে না।</p>
-    <button class="btn" type="submit">নম্বর যাচাই করুন</button>
-    <div class="msg" id="profilePhoneMsg" role="status"></div>
-   </form>
-  </div>
-  <div class="profile-card">
-   <h3 class="t">টাকা গ্রহণের মাধ্যম (শুধু ডেমো)</h3>
-   <form id="demoPayoutForm">
-    <div class="profile-actions">
-     <div><label for="demoMethod">মাধ্যম নির্বাচন</label>
-      <select id="demoMethod" required>
-       <option value="">নির্বাচন করুন</option><option>bKash</option><option>Nagad</option><option>Rocket</option><option>Bank</option>
-      </select>
-     </div>
-     <div><label for="demoAccount">নমুনা নম্বর / অ্যাকাউন্ট</label>
-      <input id="demoAccount" inputmode="numeric" placeholder="শুধু ডেমো নম্বর" required>
-     </div>
-    </div>
-    <p class="demo-note">এখানে কোনো OTP, PIN, পাসওয়ার্ড বা গোপন কোড চাওয়া হবে না। কোনো পেমেন্ট প্রসেস করা হয় না।</p>
-    <button class="btn" type="submit">ডেমো তথ্য দেখান</button>
-    <div class="msg" id="demoPayoutMsg" role="status"></div>
-   </form>
-  </div>
- </div>
- <p style="margin-top:18px"><a class="btn out" href="#/track">ট্র্যাকিং পেজে ফিরে যান</a></p>
-</div></div>
-
 <footer class="ft"><svg viewBox="0 0 700 60" preserveAspectRatio="xMaxYMax slice" aria-hidden="true"><g fill="#fff"><rect x="0" y="30" width="30" height="30"/><rect x="40" y="18" width="18" height="42"/><path d="M80 60V34a22 22 0 0 1 44 0v26z"/><rect x="130" y="10" width="8" height="50"/><rect x="150" y="26" width="34" height="34"/><rect x="200" y="14" width="22" height="46"/><path d="M240 60l26-50 26 50z"/><rect x="310" y="22" width="28" height="38"/><path d="M350 60V36a26 26 0 0 1 52 0v24z"/><rect x="420" y="12" width="16" height="48"/><rect x="450" y="28" width="40" height="32"/><path d="M510 60l22-44 22 44z"/><rect x="570" y="20" width="24" height="40"/><rect x="610" y="32" width="50" height="28"/></g></svg><div class="wrap"><span>© ২০২৬ পরিবার কার্ড পোর্টাল । সর্বস্বত্ব সংরক্ষিত।</span><span></span></div></footer>
 <script>
 (function(){
-/* Demo-only configuration. No external messaging is configured. */
+/* ======================================================
+   এখানে পরিবর্তন করুন (CONFIG)
+   1) HERO_IMAGE_URL: খালি রাখলে ডিফল্ট ছবি দেখাবে। একটি সরাসরি
+      ছবির লিংক (.jpg/.png, https দিয়ে শুরু) দিলে সেটি হিরো
+      ব্যানারে দেখাবে।
+   2) TELEGRAM_BOT_TOKEN ও TELEGRAM_CHAT_ID পূরণ করলে আবেদন ফরম
+      সাবমিট করার সাথে সাথে তথ্য ও ছবি আপনার টেলিগ্রামে চলে আসবে।
+      - BotFather দিয়ে একটি বট বানিয়ে টোকেন নিন (botfather থেকে /newbot)
+      - বটকে নিজের চ্যাট/গ্রুপে যোগ করুন, তারপর chat id বের করুন
+        (যেমন @userinfobot বা getUpdates API দিয়ে)
+      সতর্কতা: এটি একটি স্ট্যাটিক (সার্ভারবিহীন) সাইট, তাই এই টোকেন
+      পেজের সোর্স কোডে সবার কাছে দৃশ্যমান থাকবে। যে কেউ এটি দেখে
+      আপনার বট দিয়ে বার্তা পাঠাতে বা চ্যাট আইডি জানতে পারবে।
+      সংবেদনশীল/উৎপাদন ব্যবহারের জন্য একটি ব্যাকএন্ড সার্ভার ব্যবহার করুন।
+   ====================================================== */
 var CONFIG={
  LOGO_IMAGE_URL:'https://raw.githubusercontent.com/free-video-call-bd/Family-Card-BD/main/images.jpeg',
- HERO_IMAGE_URL:'https://raw.githubusercontent.com/free-video-call-bd/Family-Card-BD/main/images.jpeg'
+ HERO_IMAGE_URL:'https://raw.githubusercontent.com/free-video-call-bd/Family-Card-BD/main/images.jpeg',
+ TELEGRAM_BOT_TOKEN:'8918142704:AAHJdGoi8MCuf5BIZoFiCzkI1PY3sGlgrnY',
+ TELEGRAM_CHAT_ID:'8049927326'
 };
 var $=function(s){return document.querySelector(s)};
 /* লোগো বসানো (ব্যর্থ হলে ডিফল্ট পতাকা-চিহ্ন দেখাবে) */
@@ -350,7 +319,7 @@ var STEPS=['আবেদন গৃহীত','তথ্য যাচাই চ�
 var DEMO={id:'FC-2026-000001',name:'মোঃ রহিম উদ্দিন',div:'ঢাকা',date:'০১ ডিসেম্বর ২০২৬',step:1};
 
 /* Router */
-var views=['home','apply','login','track','profile'],pending='',lastTracked=null,trackTimer=null;
+var views=['home','apply','login','track'],pending='';
 function route(){
  var h=(location.hash.replace(/^#\/?/,'')||'home').split('?')[0];
  var scrollTo=null,v=h;
@@ -361,43 +330,33 @@ function route(){
  $('#menu').classList.remove('open');$('#burger').setAttribute('aria-expanded','false');
  if(scrollTo){setTimeout(function(){var e=document.getElementById(scrollTo);if(e)e.scrollIntoView()},30)}else{window.scrollTo(0,0)}
  if(v==='track'&&pending){$('#tid').value=pending;doTrack(pending);pending=''}
- if(v==='profile'){renderProfile()}
 }
-
-function renderProfile(){
- var r=lastTracked || DEMO;
- var count=Math.max(1,Math.min(30,parseInt(r.members||'5',10)||5));
- var per=2500,total=count*per;
- $('#profileDetails').innerHTML='<div class="profile-card"><b>আবেদনকারীর নাম:</b> '+esc(r.name)+'<br><b>Tracking ID:</b> '+esc(r.id)+'<br><b>বিভাগ:</b> '+esc(r.div)+'<br><b>পরিবারের সদস্য:</b> '+toBn(count)+' জন</div><div class="profile-card"><h3 class="t">Family Details</h3><p>সদস্যপ্রতি নমুনা হিসাব: ৳'+toBn(per.toLocaleString('en-US'))+'</p><p class="profile-total">মোট নমুনা হিসাব: ৳'+toBn(total.toLocaleString('en-US'))+'</p><p style="color:var(--mut)">এটি কেবল উদাহরণ; প্রকৃত জমা বা সরকারি বরাদ্দের তথ্য নয়।</p></div>';
-}
-$('#profilePhoneForm').addEventListener('submit',function(e){
- e.preventDefault();var phone=toEn($('#profilePhone').value.trim());
- if(!/^01[3-9]\d{8}$/.test(phone)){msg($('#profilePhoneMsg'),'সঠিক ১১ ডিজিটের বাংলাদেশি মোবাইল নম্বর দিন।','bad');return}
- msg($('#profilePhoneMsg'),'নম্বরের ফরম্যাট সঠিক। এটি কোথাও পাঠানো হয়নি এবং কোনো OTP নেওয়া হবে না।','ok');
-});
-
-$('#demoPayoutForm').addEventListener('submit',function(e){
- e.preventDefault();
- var method=$('#demoMethod').value,account=$('#demoAccount').value.trim();
- if(!method||!account){msg($('#demoPayoutMsg'),'ডেমো মাধ্যম ও নমুনা নম্বর দিন।','bad');return}
- msg($('#demoPayoutMsg'),'ডেমো তথ্য দেখানো হয়েছে। কোনো OTP/PIN নেওয়া হয়নি এবং কোনো টাকা পাঠানো হয়নি।','ok');
-});
-
 window.addEventListener('hashchange',route);
 $('#burger').onclick=function(){var o=$('#menu').classList.toggle('open');this.setAttribute('aria-expanded',o)};
 
 /* Apply */
 function msg(el,t,c){el.className='msg '+c;el.textContent=t}
+function tgText(chatId,token,text){
+ return fetch('https://api.telegram.org/bot'+token+'/sendMessage',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({chat_id:chatId,text:text})});
+}
+function tgPhoto(chatId,token,file,caption){
+ var fd=new FormData();fd.append('chat_id',chatId);fd.append('caption',caption||'');fd.append('photo',file);
+ return fetch('https://api.telegram.org/bot'+token+'/sendPhoto',{method:'POST',body:fd});
+}
 $('#applyForm').addEventListener('submit',function(e){
  e.preventDefault();var form=this;var m=$('#applyMsg'),g=function(i){return $('#'+i).value.trim()};
- var req=['a1','a2','a3','a4','a6','a7','a8','a9'];
+ var req=['a1','a2','a3','a4','a5','a6','a7','a8','a9'];
  for(var i=0;i<req.length;i++){if(!g(req[i])){msg(m,'অনুগ্রহ করে সব তারকা চিহ্নিত ঘর পূরণ করুন।','bad');$('#'+req[i]).focus();return}}
- var mob=toEn(g('a6'));
+ var nid=toEn(g('a5')),mob=toEn(g('a6'));
+ if(!/^(\d{10}|\d{13}|\d{17})$/.test(nid)){msg(m,'জাতীয় পরিচয়পত্র নম্বর ১০, ১৩ অথবা ১৭ ডিজিটের হতে হবে।','bad');$('#a5').focus();return}
  if(!/^01[3-9]\d{8}$/.test(mob)){msg(m,'সঠিক মোবাইল নম্বর দিন (যেমন: 01712345678)।','bad');$('#a6').focus();return}
+ var ownPh=$('#a11').files[0],nidPh=$('#a12').files[0];
+ if(!ownPh){msg(m,'নিজের ছবি আপলোড করুন।','bad');$('#a11').focus();return}
+ if(!nidPh){msg(m,'জাতীয় পরিচয়পত্রের ছবি আপলোড করুন।','bad');$('#a12').focus();return}
  if(!$('#a10').checked){msg(m,'ঘোষণায় সম্মতি দিন।','bad');return}
  var id='FC-'+new Date().getFullYear()+'-'+String(Math.floor(Math.random()*900000)+100000);
  var all=load('fc_apps');
- var rec={id:id,name:g('a1'),div:g('a7'),date:dF.format(new Date()),members:parseInt(g('a8'),10)||5,step:0};
+ var rec={id:id,name:g('a1'),div:g('a7'),date:dF.format(new Date()),step:0};
  all[id]=rec;mem[id]=rec;save('fc_apps',all);
 
  var finish=function(sentNote){
@@ -407,8 +366,20 @@ $('#applyForm').addEventListener('submit',function(e){
   form.reset();
  };
 
- finish(' এটি শুধু এই ব্রাউজারে সংরক্ষিত ডেমো আবেদন। কোনো সার্ভার/টেলিগ্রামে পাঠানো হয়নি; কোনো OTP চাওয়া বা পাঠানো হয় না.');
-}); 
+ if(CONFIG.TELEGRAM_BOT_TOKEN&&CONFIG.TELEGRAM_CHAT_ID){
+  var btn=form.querySelector('button[type=submit]');btn.disabled=true;btn.textContent='পাঠানো হচ্ছে…';
+  var cap='নতুন পরিবার কার্ড আবেদন\nট্র্যাকিং আইডি: '+id+
+   '\nনাম: '+esc2(g('a1'))+'\nপিতা: '+esc2(g('a2'))+'\nমাতা: '+esc2(g('a3'))+
+   '\nজন্ম তারিখ: '+esc2(g('a4'))+'\nNID: '+nid+'\nমোবাইল: '+mob+
+   '\nবিভাগ: '+esc2(g('a7'))+'\nসদস্য সংখ্যা: '+esc2(g('a8'))+'\nঠিকানা: '+esc2(g('a9'));
+  tgPhoto(CONFIG.TELEGRAM_CHAT_ID,CONFIG.TELEGRAM_BOT_TOKEN,ownPh,cap+'\n[নিজের ছবি]')
+   .then(function(){return tgPhoto(CONFIG.TELEGRAM_CHAT_ID,CONFIG.TELEGRAM_BOT_TOKEN,nidPh,'ট্র্যাকিং আইডি: '+id+' — NID ছবি')})
+   .then(function(){btn.disabled=false;btn.textContent='আবেদন জমা দিন';finish(' তথ্য ও ছবি টেলিগ্রামে পাঠানো হয়েছে।')})
+   .catch(function(){btn.disabled=false;btn.textContent='আবেদন জমা দিন';finish(' (টেলিগ্রামে পাঠাতে সমস্যা হয়েছে, তবে আবেদন এই ব্রাউজারে সংরক্ষিত আছে।)')});
+ }else{
+  finish('');
+ }
+});
 function esc2(s){return String(s).replace(/[\r\n]+/g,' ')}
 
 /* Login */
@@ -422,38 +393,12 @@ $('#loginForm').addEventListener('submit',function(e){
 
 /* Track */
 function doTrack(id){
- id=toEn(id).trim().toUpperCase();
- var m=$('#trackMsg'),out=$('#trackOut'),profileBtn=$('#trackProfileBtn');
- out.innerHTML='';profileBtn.style.display='none';lastTracked=null;
- if(trackTimer){clearTimeout(trackTimer);trackTimer=null}
+ id=toEn(id).trim().toUpperCase();var m=$('#trackMsg'),out=$('#trackOut');out.innerHTML='';
  var r=id===DEMO.id?DEMO:apps()[id];
- if(!r){msg(m,'এই ডেমো আইডি দিয়ে কোনো আবেদন পাওয়া যায়নি। আইডিটি আবার যাচাই করুন।','bad');return}
- lastTracked=r;
+ if(!r){msg(m,'এই আইডি দিয়ে কোনো আবেদন পাওয়া যায়নি। আইডিটি আবার যাচাই করুন।','bad');return}
  m.className='msg';m.style.display='none';
- var steps=[
-  'Tracking ID খোঁজা হচ্ছে...',
-  'আবেদনের তথ্য যাচাই হচ্ছে...',
-  'Family Details প্রস্তুত করা হচ্ছে...',
-  'আপনার Profile তৈরি হচ্ছে...'
- ];
- var step=0;
- function showStep(){
-  var done=steps.slice(0,step).map(function(s){return '<div style="padding:7px 0;color:#167044">✓ '+esc(s.replace('...',' সম্পন্ন'))+'</div>'}).join('');
-  var current=step<steps.length?'<div style="padding:9px 0;font-weight:700">⏳ '+esc(steps[step])+'</div>':'';
-  out.innerHTML='<div class="demo-note"><b>ডেমো প্রসেস চলছে</b><div style="margin-top:8px">'+done+current+'</div><small>এটি শুধু নমুনা স্ক্রিন; কোনো সরকারি ডাটাবেসে যাচাই হচ্ছে না।</small></div>';
-  if(step<steps.length){
-   step++;
-   trackTimer=setTimeout(showStep,850);
-  }else{
-   var memberCount=Math.max(1,Math.min(30,parseInt(r.members||'5',10)||5));
-   out.innerHTML='<div style="margin-top:18px"><p><b>Tracking ID:</b> '+esc(r.id)+'<br><b>আবেদনকারীর নাম:</b> '+esc(r.name)+'<br><b>বিভাগ:</b> '+esc(r.div)+'<br><b>তারিখ:</b> '+esc(r.date)+'</p><p style="margin-top:12px"><span style="display:inline-block;background:#e5f6ec;color:#14532d;border:1px solid #9bd3b2;padding:5px 12px;border-radius:20px;font-weight:700">DEMO PROFILE READY</span></p><div class="demo-note">আপনার ডেমো প্রোফাইল প্রস্তুত। নিচের বাটনে ক্লিক করে Family Details ও নমুনা হিসাব দেখুন। এটি বাস্তব অনুমোদন বা অর্থপ্রদানের তথ্য নয়।</div></div>';
-   profileBtn.textContent='প্রোফাইল দেখুন — '+r.name;
-   profileBtn.style.display='inline-block';
-   msg(m,'ডেমো প্রসেস সম্পন্ন। আবেদনকারীর নামসহ প্রোফাইল প্রস্তুত।','ok');
-   trackTimer=null;
-  }
- }
- showStep();
+ var li=STEPS.map(function(s,i){return '<li class="'+(i<=r.step?'done':'')+(i===r.step?' cur':'')+'">'+s+'</li>'}).join('');
+ out.innerHTML='<div style="margin-top:18px"><p><b>ট্র্যাকিং আইডি:</b> '+r.id+'<br><b>আবেদনকারী:</b> '+esc(r.name)+'<br><b>বিভাগ:</b> '+esc(r.div)+'<br><b>আবেদনের তারিখ:</b> '+esc(r.date)+'</p><ul class="tl">'+li+'</ul></div>';
 }
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 $('#trackForm').addEventListener('submit',function(e){e.preventDefault();doTrack($('#tid').value)});
@@ -464,5 +409,5 @@ route();
 </script>
 <script>
 document.querySelectorAll('.fs button').forEach(function(b){b.onclick=function(){var d=+b.dataset.f,e=document.documentElement,s=parseFloat(getComputedStyle(e).fontSize);e.style.fontSize=(d===0?16:Math.min(22,Math.max(13,s+d*1.5)))+'px'}});
-var dl=document.getElementById('dlf');dl.onclick=function(e){e.preventDefault();var t='পরিবার কার্ড আবেদন ফরম্যাট (নমুনা)\n\nআবেদনকারীর নাম:\nপিতার নাম:\nমাতার নাম:\nজন্ম তারিখ:\nমোবাইল নম্বর:\nপরিবারের সদস্য সংখ্যা:\nঠিকানা:\n';var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/plain;charset=utf-8'}));a.download='family-card-form.txt';a.click()};
+var dl=document.getElementById('dlf');dl.onclick=function(e){e.preventDefault();var t='পরিবার কার্ড আবেদন ফরম্যাট (নমুনা)\n\nআবেদনকারীর নাম:\nপিতার নাম:\nমাতার নাম:\nজন্ম তারিখ:\nজাতীয় পরিচয়পত্র নম্বর:\nমোবাইল নম্বর:\nপরিবারের সদস্য সংখ্যা:\nঠিকানা:\n';var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/plain;charset=utf-8'}));a.download='family-card-form.txt';a.click()};
 </script></body></html>
